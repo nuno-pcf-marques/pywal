@@ -1,0 +1,45 @@
+/* pywal -> libadwaita named colors (used by GTK4/libadwaita and adw-gtk3) */
+/* rendered to ~/.cache/wal/colors-gtk.css, imported from gtk-3.0/gtk.css and gtk-4.0/gtk.css */
+
+@define-color accent_color {color4};
+@define-color accent_bg_color {color2};
+@define-color accent_fg_color {foreground};
+
+@define-color window_bg_color {background};
+@define-color window_fg_color {foreground};
+
+@define-color view_bg_color shade({background}, 0.85);
+@define-color view_fg_color {foreground};
+
+@define-color headerbar_bg_color shade({background}, 1.25);
+@define-color headerbar_fg_color {foreground};
+@define-color headerbar_border_color {foreground};
+@define-color headerbar_backdrop_color @window_bg_color;
+@define-color headerbar_shade_color rgba(0, 0, 0, 0.36);
+@define-color headerbar_darker_shade_color rgba(0, 0, 0, 0.9);
+
+@define-color sidebar_bg_color shade({background}, 1.1);
+@define-color sidebar_fg_color {foreground};
+@define-color sidebar_backdrop_color @window_bg_color;
+@define-color sidebar_shade_color rgba(0, 0, 0, 0.36);
+@define-color secondary_sidebar_bg_color shade({background}, 1.05);
+@define-color secondary_sidebar_fg_color {foreground};
+@define-color secondary_sidebar_backdrop_color @window_bg_color;
+@define-color secondary_sidebar_shade_color rgba(0, 0, 0, 0.36);
+
+@define-color card_bg_color alpha({foreground}, 0.05);
+@define-color card_fg_color {foreground};
+@define-color card_shade_color rgba(0, 0, 0, 0.36);
+
+@define-color dialog_bg_color shade({background}, 1.15);
+@define-color dialog_fg_color {foreground};
+
+@define-color popover_bg_color shade({background}, 1.2);
+@define-color popover_fg_color {foreground};
+@define-color popover_shade_color rgba(0, 0, 0, 0.25);
+
+@define-color thumbnail_bg_color shade({background}, 1.2);
+@define-color thumbnail_fg_color {foreground};
+
+@define-color shade_color rgba(0, 0, 0, 0.36);
+@define-color scrollbar_outline_color rgba(0, 0, 0, 0.5);

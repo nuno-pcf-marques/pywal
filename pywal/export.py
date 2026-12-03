@@ -61,7 +61,7 @@ def template(colors, input_file, output_file=None):
                 new_color_clean = (new_color.replace('[', '_')
                                             .replace(']', '_')
                                             .replace('.', '_'))
-                template_data[i] = l.replace(replace_str,
+                l = template_data[i] = l.replace(replace_str,
                                              "color" + new_color_clean)
                 colors["color" + new_color_clean] = new_color
     try:
@@ -111,7 +111,10 @@ def get_export_type(export_type):
         "xmonad": "colors.hs",
         "yaml": "colors.yml",
         "lua": "colors.lua",
-        "conf": "colors.conf"
+        "conf": "colors.conf",
+        "gtk": "colors-gtk.css",
+        "qt6ct": "colors-qt6ct.conf",
+        "kde": "colors-kde.colors"
     }.get(export_type, export_type)
 
 
